@@ -1,0 +1,18 @@
+# Sensitive credentials - NEVER push to GitHub
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Build artifacts
+.buildozer/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
